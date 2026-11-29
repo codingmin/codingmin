@@ -16,6 +16,8 @@
 
 ### Blog posts:
 - [基于TensorRT C++ API部署ResNet50模型](https://www.cnblogs.com/D95s/p/23819320)
+- [优化性能-part1](https://www.cnblogs.com/D95s/p/23819350)
+- [优化性能-part2](https://www.cnblogs.com/D95s/p/23819351)
 <!--
 **codingmin/codingmin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 

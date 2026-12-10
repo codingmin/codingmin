@@ -10,10 +10,6 @@
 <img src="https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white" />
 <img src="https://img.shields.io/badge/TensorRT-76B900?style=flat-square&logo=nvidia&logoColor=white" />
 
-
-### Most Used Languages
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=codingmin&layout=donut&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
-
 ### Blog posts:
 - [基于TensorRT C++ API部署ResNet50模型](https://www.cnblogs.com/D95s/p/23819320)
 - [优化性能-part1](https://www.cnblogs.com/D95s/p/23819350)
